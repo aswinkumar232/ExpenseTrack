@@ -19,4 +19,5 @@ app.include_router(closing_router)
 
 @app.get("/")
 def root():
+    print("test")
     return {"message": "Welcome to the Expense Tracker API"}
